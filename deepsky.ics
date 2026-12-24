@@ -5,17 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Astro-Wetter & DWARF 3
 X-WR-TIMEZONE:Europe/Berlin
-BEGIN:VEVENT
-UID:astro-2026-12-26@deepsky
-DTSTAMP:20261224T111018Z
-DTSTART:20261226T170919Z
-DTEND:20261227T050754Z
-SUMMARY:🔭 🟡 Deep Sky (Neukirchen): 66%
-DESCRIPTION:Standort: Neukirchen (50.7545, 12.8855)\nAstro-Dunkelheit (Sonne <= -18°): 17:09 - 05:07 UTC\nBewölkung (Nacht): Schnitt 22% | Spitze 48% (Low 16% / High 6%)\nMond: ~80% | Aufgang: 18:19 | Untergang: 09:12\nNiederschlag: 5% (0.0 mm)\nLuftfeuchtigkeit: 89% ⚠️ (Tau-Risiko)\n\nDWARF 3 Empfehlungen & Filter (nach Zenit, Europe/Berlin):\n• M76 (Kleine Hantel (Little Dumbbell)) [🟢 DWARF 3: Duo-Band Filter] - Max: 89° (Zenit: 19:29 Uhr)\n• Sh2-132 (Löwennebel (Lion Nebula)) [🟢 DWARF 3: Duo-Band Filter] - Max: 85° (Zenit: 16:07 Uhr)\n• NGC 281 (Pacman-Nebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 84° (Zenit: 18:40 Uhr)\n• IC 1396 (Elefantenrüsselnebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 83° (Zenit: 15:24 Uhr)\n• Sh2-142 (Zauberer-Nebel (Wizard Nebula)) [🟢 DWARF 3: Duo-Band Filter] - Max: 83° (Zenit: 16:34 Uhr)\n• Sh2-157 (Hummernebel (Lobster)) [🟢 DWARF 3: Duo-Band Filter] - Max: 81° (Zenit: 17:03 Uhr)\n• IC 1848 (Seelennebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 80° (Zenit: 20:38 Uhr)\n• NGC 7635 (Blasennebel (Bubble)) [🟢 DWARF 3: Duo-Band Filter] - Max: 80° (Zenit: 17:08 Uhr)\n• IC 1805 (Herznebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 79° (Zenit: 20:20 Uhr)\n• IC 1795 (Fischkopfnebel (Fishhead Nebula)) [🟢 DWARF 3: Duo-Band Filter] - Max: 79° (Zenit: 20:14 Uhr)\n• Sh2-155 (Höhlennebel (Cave Nebula)) [🟢 DWARF 3: Duo-Band Filter] - Max: 78° (Zenit: 16:44 Uhr)\n• NGC 1499 (Kaliforniennebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 76° (Zenit: 21:50 Uhr)\n• IC 410 (Kaulquappen-Nebel (Tadpole)) [🟢 DWARF 3: Duo-Band Filter] - Max: 73° (Zenit: 23:09 Uhr)\n• NGC 7822 (Fragezeichen-Nebel) [🟢 DWARF 3: Duo-Band Filter] - Max: 73° (Zenit: 17:51 Uhr)\n• IC 443 (Quallennebel (Jellyfish)) [🟢 DWARF 3: Duo-Band Filter] - Max: 62° (Zenit: 00:03 Uhr)\n\nErstellt via Open-Meteo Astro API (best_match)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Astro-Wetter Erinnerung
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
 END:VCALENDAR
